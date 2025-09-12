@@ -21,7 +21,7 @@ public static class Locators
 
 
     public static By ABalance = By.CssSelector("[class='balanceAmount']");
-    public static By AProviders = By.CssSelector("[class='balanceAmount']");
+    public static By AProviders = By.CssSelector("[class='casinoCategoryChooserContainer']");
 
 
 
