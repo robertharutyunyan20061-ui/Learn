@@ -12,7 +12,7 @@ namespace Soft.Pages
 
             FindElement(Locators.Language).Click();
             FindElement(Locators.English).Click();
-            _wait.Until(d => d.Url.Contains("/en/"));
+            _wait.Until(driver => driver.Url.Contains("/en/"));
         }
         public static void Login()
         {
@@ -44,7 +44,7 @@ namespace Soft.Pages
             var game = _driver.FindElements(locator).ElementAt(randomIndex);
             _actions.MoveToElement(game).Perform();
             _driver.FindElement(Locators.PlayButton).Click();
-            _wait.Until(d => d.Url.Contains("openGames"));
+            _wait.Until(driver => driver.Url.Contains("openGames"));
 
         }
     }
