@@ -15,13 +15,11 @@ public class BasePage
     public static WebDriverWait _wait;
     public static Actions _actions;
 
-
     public static void InitDriver(IWebDriver driver, Actions actions)
     {
         _driver = driver;
         _wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
         _actions = actions;
-
     }
 
     public static IWebElement FindElement(By locator)
@@ -34,12 +32,5 @@ public class BasePage
     {
         _actions.MoveToElement(locator).Perform();
     }
-
-    public static void FindElements(By locator)
-    {
-         _driver.FindElements(locator);
-    }
-
-
 
 }
